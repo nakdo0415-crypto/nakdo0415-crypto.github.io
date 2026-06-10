@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nakdo0415_crypto.twa",
+        "sha256_cert_fingerprints": ["86:1F:2A:19:52:46:12:E7:A5:F0:B5:F0:4C:34:09:74:2E:B5:3F:A0:27:94:49:22:47:8D:A8:FA:CE:27:6A:AC"]
+      }
+    }]
